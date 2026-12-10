@@ -2018,3 +2018,9 @@ footer {
 .airshow-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff}
 .airshow-play::after{content:"";position:absolute;left:25px;top:18px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
 #lightbox video{max-width:92vw;max-height:88vh;background:#000}
+/* iPad paysage : menu complet resserré pour que les drapeaux de langue restent visibles */
+@media (min-width:1025px) and (max-width:1230px){
+  .nav-inner{padding:0 14px}
+  .nav-link{padding:8px 6px;font-size:11.5px;letter-spacing:.04em}
+  .lang-switcher{margin-left:2px}
+}
